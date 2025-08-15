@@ -1,0 +1,85 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "username": "admin",
+      "password": "admin00",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "username": "nurse",
+      "password": "nurse11",
+      "role": "caretaker"
+    },
+    {
+      "id": "u3",
+      "username": "family",
+      "password": "family22",
+      "role": "family"
+    }
+  ],
+  "patients": [
+    {
+      "id": "p1",
+      "name": "Martin",
+      "age": 19,
+      "condition": "Pneumonia",
+      "caretakerId": "u2",
+      "familyUserId": "u3",
+      "ehr": {
+        "summary": "No prior chronic disease; admitted with bilateral pneumonia; ARDS risk."
+      },
+      "emr": {
+        "admissionDate": "2025-08-01",
+        "ward": "ICU-2",
+        "notes": "Empiric antibiotics; on vent; daily ABG."
+      }
+    },
+    {
+      "id": "p2",
+      "name": "Asha",
+      "age": 22,
+      "condition": "ARDS",
+      "caretakerId": "u2",
+      "familyUserId": null,
+      "ehr": {
+        "summary": "Post-viral ARDS; history of asthma."
+      },
+      "emr": {
+        "admissionDate": "2025-08-10",
+        "ward": "ICU-1",
+        "notes": "High PEEP; prone cycles."
+      }
+    },
+    {
+      "id": "p3",
+      "name": "John Doe",
+      "age": 35,
+      "condition": "COPD Exacerbation",
+      "caretakerId": "u2",
+      "familyUserId": null,
+      "ehr": {
+        "summary": "Smoker; GOLD stage III."
+      },
+      "emr": {
+        "admissionDate": "2025-08-12",
+        "ward": "ICU-4",
+        "notes": "BiPAP trial failed; intubated."
+      }
+    }
+  ],
+  "healthRecords": [],
+  "needs": [],
+  "messages": [],
+  "assignments": [
+    {
+      "caretakerId": "u2",
+      "patientIds": [
+        "p1",
+        "p2",
+        "p3"
+      ]
+    }
+  ]
+}
